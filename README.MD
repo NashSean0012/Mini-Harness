@@ -2,7 +2,7 @@
 
 一个从 0 手写的极简 Python Agent Runtime（Data Agent 场景），用于拆解 `Model + Harness = Agent` 的核心机制。
 
-## 架构分层（`step5/`）
+## 架构分层（`mini-harness/`）
 - `loop.py`：核心 `Agent Loop`、工具调度与最大步数熔断
 - `sandbox.py`：基于 `subprocess` 的受限代码执行与超时强杀
 - `context.py`：工具超长输出掐头留尾截断，防止撑爆上下文
